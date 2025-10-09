@@ -1,4 +1,4 @@
-"""
+
 #Print all numbers from 1 to 100 that are even.
 for num in range(1,101):
     if(num % 2 == 0 ):
@@ -107,7 +107,7 @@ num2 = int(input("enter 2nd number : "))
 for i in range(num1,num2+1):
     if(i % 4 == 0):
         print(i, end = " ")
-"""
+
 #Print the sum of all odd numbers from 1 to 100 using a loop.
 summ = 0
 for i in range(1,101):
