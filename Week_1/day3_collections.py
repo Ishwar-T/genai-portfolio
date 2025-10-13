@@ -79,45 +79,45 @@ print(name[::-1])
 
 #Count how many vowels are in a string.
 
-vovels = ['a','e','i','o','u','A','E','I','O','U']
+vowels = ['a','e','i','o','u','A','E','I','O','U']
 count = 0
 name = input("enter your full name : ")
 for i in name:
-    if i in vovels:
+    if i in vowels:
         count += 1
-print(f"total numbers of ovels in a string is {count}")
+print(f"total numbers of vowels in a string is {count}")
 
 #Count how many unique vowels are in a string.
-vovels = ['a','e','i','o','u']
+vowels = ['a','e','i','o','u']
 count = 0
 name = input("enter your full name : ").lower()
 for i in name:
-    if i in vovels:
+    if i in vowels:
         count += 1
-        vovels.remove(i)
-print(f"total numbers of ovels in a string is {count}")
+        vowels.remove(i)
+print(f"total numbers of vowels in a string is {count}")
 
 #Check if a string is a palindrome (same forward and backward).
 string = input("enter any string to cheak if its palindrome or not : ").lower()
 i = 0
 j = len(string) -1
-cheak = True
+check = True
 while i < j:
     if(string[i] != string[j]):
-        cheak = False
+        check = False
         break
     i += 1
     j -= 1
-if cheak:
+if check:
     print("string is palindrome")
 else:
     print("string is not palindrome")
-"""
+
 #Replace all spaces in a string with underscores.
 name = input("enter your full name : ")
 name = name.replace(' ','_')
 print(name)
-
+"""
 
 """
 4. Mini Project (combine all)

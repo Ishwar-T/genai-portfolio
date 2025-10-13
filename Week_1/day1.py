@@ -48,7 +48,7 @@ b = 20
 
 a,b = b,a
 print("a",a , "b ",b)
-
+"""
 
 #Simple Interest Calculator
 #Input: principal, rate, time
@@ -91,7 +91,7 @@ height = float(input("enter your height in meters"))
 
 BMI = weight/(height*height)
 print(f"your BMI is {BMI}")
-"""
+
 #Seconds Converter
 #Input: number of seconds (e.g., 5000)
 #Output: hours, minutes, seconds (e.g., 1h 23m 20s).
@@ -103,3 +103,4 @@ h = int(m/60)
 print(f"seconds {s}")
 print(f"minits {m}")
 print(f"hours {h}")
+

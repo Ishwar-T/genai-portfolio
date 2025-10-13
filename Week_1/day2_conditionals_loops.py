@@ -1,4 +1,4 @@
-
+"""
 #Print all numbers from 1 to 100 that are even.
 for num in range(1,101):
     if(num % 2 == 0 ):
@@ -52,7 +52,7 @@ if(age < 12):
 elif(age >= 12 and age < 18):
     print("you are a teen")
 else:
-    print("you are adult")
+    print("you are an adult")
 
 #Print all multiples of 3 between 1 and 100 and also count how many there are.
 counter =0
@@ -93,8 +93,8 @@ for i in range(1,6):
 #Ask the user for a number and check if it is a prime number using a loop.
 num = int(input("enter a number: "))
 cheak = True
-for i in range(1,num):
-    if(num % 2 == 0):
+for i in range(2,num):
+    if(num % i == 0):
         cheak = False
 if cheak :
     print(f"{num} is prime")
@@ -114,3 +114,4 @@ for i in range(1,101):
     if i % 2 != 0:
         summ += i
 print(f"sum of all odd numbers from 1 to 100 is {summ}")
+"""
